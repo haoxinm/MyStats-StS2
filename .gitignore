@@ -1,0 +1,19 @@
+# Build artifacts
+.godot/
+*.dll
+*.pdb
+*.deps.json
+packages/
+
+# IDE
+.vs/
+.vscode/
+*.user
+*.suo
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Dev notes (contains local paths)
+DEVLOG.md

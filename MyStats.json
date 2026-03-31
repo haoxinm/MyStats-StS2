@@ -1,0 +1,11 @@
+{
+  "id": "MyStats",
+  "name": "My Stats",
+  "author": "hma",
+  "description": "Displays card pick rates and win rates on reward and shop screens",
+  "version": "v0.1.0",
+  "has_pck": false,
+  "has_dll": true,
+  "dependencies": [],
+  "affects_gameplay": false
+}
